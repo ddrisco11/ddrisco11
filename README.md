@@ -24,6 +24,15 @@ Let's connect: david.driscoll@columbia.edu
   </tr>
   <tr>
     <td width="190" align="center">
+      <a href="https://github.com/ddrisco11/nfl-big-data-bowl-2027"><img src="https://raw.githubusercontent.com/ddrisco11/nfl-big-data-bowl-2027/main/assets/nfl-big-data-bowl.jpg" alt="NFL Big Data Bowl competition artwork" width="180" /></a>
+    </td>
+    <td>
+      <strong><a href="https://github.com/ddrisco11/nfl-big-data-bowl-2027">NFL Big Data Bowl</a></strong><br />
+      Can Combine movement predict how difficult an NFL route is to recognize? I train causal sequence models, integrate their uncertainty at 10 Hz, and test player-level reliability and links to separation. <a href="https://github.com/ddrisco11/nfl-big-data-bowl-2027/blob/main/docs/writeup.md">Read the analysis</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="190" align="center">
       <a href="https://github.com/ddrisco11/response-to-prompt"><img src="https://raw.githubusercontent.com/ddrisco11/response-to-prompt/main/trout.png" alt="TROUT model card with an illustrated rainbow trout" width="180" /></a>
     </td>
     <td>
