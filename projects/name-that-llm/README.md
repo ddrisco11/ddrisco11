@@ -1,3 +1,7 @@
+<p>
+  <img src="../../assets/cards/name-that-llm.png" alt="Name That LLM illustrated card" width="100%" />
+</p>
+
 <p align="center"><a href="https://www.kaggle.com/competitions/name-that-llm"><img src="assets/kaggle-banner.png" width="560" alt="Official Kaggle artwork for Name That LLM"></a></p>
 
 # Name That LLM

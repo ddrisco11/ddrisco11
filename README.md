@@ -15,7 +15,7 @@ Let's connect: david.driscoll@columbia.edu
 <table>
   <tr>
     <td width="190" align="center">
-      <a href="projects/name-that-llm/"><img src="projects/name-that-llm/assets/kaggle-banner.png" alt="Name That LLM competition artwork" width="180" /></a>
+      <a href="projects/name-that-llm/"><img src="assets/cards/name-that-llm.png" alt="Name That LLM project card with a detective magnifying glass" width="180" /></a>
     </td>
     <td>
       <strong><a href="projects/name-that-llm/">Name That LLM</a></strong><br />
@@ -51,7 +51,7 @@ Let's connect: david.driscoll@columbia.edu
   </tr>
   <tr>
     <td width="190" align="center">
-      <a href="https://github.com/ddrisco11/Spatial-Graph-Pipeline"><img src="assets/spatial-graph.png" alt="Spatial graph showing places and their relationships in prose" width="180" /></a>
+      <a href="https://github.com/ddrisco11/Spatial-Graph-Pipeline"><img src="assets/cards/spatial-graph.png" alt="Spatial Graph project card with a connected landscape" width="180" /></a>
     </td>
     <td>
       <strong><a href="https://github.com/ddrisco11/Spatial-Graph-Pipeline">Spatial Graph</a></strong><br />
@@ -60,7 +60,7 @@ Let's connect: david.driscoll@columbia.edu
   </tr>
   <tr>
     <td width="190" align="center">
-      <a href="https://github.com/ddrisco11/chase_api"><img src="assets/chase-api.jpg" alt="Chase API underwater robotics project photo" width="180" /></a>
+      <a href="https://github.com/ddrisco11/chase_api"><img src="assets/cards/chase-api.png" alt="Chase API project card with an underwater robot" width="180" /></a>
     </td>
     <td>
       <strong><a href="https://github.com/ddrisco11/chase_api">Chase API</a></strong><br />
@@ -69,7 +69,7 @@ Let's connect: david.driscoll@columbia.edu
   </tr>
   <tr>
     <td width="190" align="center">
-      <a href="https://github.com/ddrisco11/training-market"><img src="assets/training-market-demo-v2.png" alt="Training Market interface with training runs, price charts, and an open position" width="180" /></a>
+      <a href="https://github.com/ddrisco11/training-market"><img src="assets/cards/training-market.png" alt="Training Market app card with a trading terminal" width="180" /></a>
     </td>
     <td>
       <strong><a href="https://github.com/ddrisco11/training-market">Training Market</a></strong><br />
@@ -78,7 +78,7 @@ Let's connect: david.driscoll@columbia.edu
   </tr>
   <tr>
     <td width="190" align="center">
-      <a href="https://ddrisco11.github.io/digitaltofilm_conversionmodel/"><img src="https://raw.githubusercontent.com/ddrisco11/digitaltofilm_conversionmodel/main/converter/park-cover.jpg" alt="Original and film-graded versions of a group portrait in a park" width="180" /></a>
+      <a href="https://ddrisco11.github.io/digitaltofilm_conversionmodel/"><img src="assets/cards/digital-to-film.png" alt="Digital to Film app card with a camera and film strip" width="180" /></a>
     </td>
     <td>
       <strong><a href="https://github.com/ddrisco11/digitaltofilm_conversionmodel">Digital to Film</a></strong><br />
