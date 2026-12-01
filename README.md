@@ -15,6 +15,15 @@ Let's connect: david.driscoll@columbia.edu
 <table>
   <tr>
     <td width="190" align="center">
+      <a href="https://github.com/ddrisco11/EurybiaPro"><img src="https://raw.githubusercontent.com/ddrisco11/EurybiaPro/main/assets/eurybiapro-app-card.png" alt="EurybiaPro app card with an illustrated shark" width="180" /></a>
+    </td>
+    <td>
+      <strong><a href="https://github.com/ddrisco11/EurybiaPro">EurybiaPro</a></strong><br />
+      An open-source native macOS workbench for marine image annotation, downloadable detection models, local fine-tuning, and reproducible held-out comparisons. <a href="https://github.com/ddrisco11/EurybiaPro#readme">Explore the 1.0 research preview</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="190" align="center">
       <a href="projects/name-that-llm/"><img src="assets/cards/name-that-llm.png" alt="Name That LLM project card with a detective magnifying glass" width="180" /></a>
     </td>
     <td>
