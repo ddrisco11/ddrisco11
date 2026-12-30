@@ -19,7 +19,7 @@ Let's connect: david.driscoll@columbia.edu
     </td>
     <td>
       <strong><a href="https://huggingface.co/spaces/ddrisco11/LOKI-bench">LOKI-bench</a></strong><br />
-      Can a single word flip a model’s stance? At 290C, I’m testing whether we can detect hidden behavioral switches from model weights alone. <a href="https://huggingface.co/spaces/ddrisco11/LOKI-bench">Try the demo</a> · <a href="https://github.com/ddrisco11/loki-demo">Project page</a><br />
+      Can we detect hidden, trigger-dependent behavior from a language model’s weights alone? At <a href="https://290c.org">290C</a>, we’re building a benchmark for backdoor detection inspired by Anthropic’s <a href="https://www.anthropic.com/research/sleeper-agents-training-deceptive-llms-that-persist-through-safety-training">Sleeper Agents</a>. <a href="https://huggingface.co/spaces/ddrisco11/LOKI-bench">Try the demo</a> · <a href="https://github.com/ddrisco11/loki-demo">Project page</a><br />
       <sub>In development · Research repository private</sub>
     </td>
   </tr>
