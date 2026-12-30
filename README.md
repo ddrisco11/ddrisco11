@@ -15,11 +15,11 @@ Let's connect: david.driscoll@columbia.edu
 <table>
   <tr>
     <td width="190" align="center">
-      <a href="https://huggingface.co/spaces/ddrisco11/LOKI-Bench"><img src="https://raw.githubusercontent.com/ddrisco11/loki-demo/main/loki.webp" alt="LOKI-Bench — 290C mesh" width="180" /></a>
+      <a href="https://huggingface.co/spaces/ddrisco11/LOKI-bench"><img src="https://raw.githubusercontent.com/ddrisco11/loki-demo/main/loki.webp" alt="LOKI-bench — 290C mesh" width="180" /></a>
     </td>
     <td>
-      <strong><a href="https://huggingface.co/spaces/ddrisco11/LOKI-Bench">LOKI-Bench</a></strong><br />
-      Can a single word flip a model’s stance? At 290C, I’m testing whether we can detect hidden behavioral switches from model weights alone. <a href="https://huggingface.co/spaces/ddrisco11/LOKI-Bench">Try the demo</a> · <a href="https://github.com/ddrisco11/loki-demo">Project page</a><br />
+      <strong><a href="https://huggingface.co/spaces/ddrisco11/LOKI-bench">LOKI-bench</a></strong><br />
+      Can a single word flip a model’s stance? At 290C, I’m testing whether we can detect hidden behavioral switches from model weights alone. <a href="https://huggingface.co/spaces/ddrisco11/LOKI-bench">Try the demo</a> · <a href="https://github.com/ddrisco11/loki-demo">Project page</a><br />
       <sub>In development · Research repository private</sub>
     </td>
   </tr>
