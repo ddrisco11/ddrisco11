@@ -15,16 +15,6 @@ Let's connect: david.driscoll@columbia.edu
 <table>
   <tr>
     <td width="190" align="center">
-      <a href="https://huggingface.co/spaces/ddrisco11/LOKI-bench"><img src="https://raw.githubusercontent.com/ddrisco11/loki-demo/main/loki.webp" alt="LOKI-bench — 290C mesh" width="180" /></a>
-    </td>
-    <td>
-      <strong><a href="https://huggingface.co/spaces/ddrisco11/LOKI-bench">LOKI-bench</a></strong><br />
-      Can we detect hidden, trigger-dependent behavior from a language model’s weights alone? At <a href="https://290c.org">290C</a>, we’re building a benchmark for backdoor detection inspired by Anthropic’s <a href="https://www.anthropic.com/research/sleeper-agents-training-deceptive-llms-that-persist-through-safety-training">Sleeper Agents</a>. <a href="https://huggingface.co/spaces/ddrisco11/LOKI-bench">Try the demo</a> · <a href="https://github.com/ddrisco11/loki-demo">Project page</a><br />
-      <sub>In development · Research repository private</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="190" align="center">
       <a href="https://github.com/ddrisco11/EurybiaPro"><img src="https://raw.githubusercontent.com/ddrisco11/EurybiaPro/main/assets/eurybiapro-app-card.png" alt="EurybiaPro app card with an illustrated shark" width="180" /></a>
     </td>
     <td>
