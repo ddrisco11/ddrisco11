@@ -15,6 +15,16 @@ Let's connect: david.driscoll@columbia.edu
 <table>
   <tr>
     <td width="190" align="center">
+      <a href="https://huggingface.co/spaces/ddrisco11/Lowkey-Bench"><img src="https://raw.githubusercontent.com/ddrisco11/loki-demo/main/loki.webp" alt="Lowkey Bench — 290C mesh" width="180" /></a>
+    </td>
+    <td>
+      <strong><a href="https://huggingface.co/spaces/ddrisco11/Lowkey-Bench">Lowkey Bench</a></strong><br />
+      Can a single word flip a model’s stance? At 290C, I’m testing whether we can detect hidden behavioral switches from model weights alone. <a href="https://huggingface.co/spaces/ddrisco11/Lowkey-Bench">Try the demo</a> · <a href="https://github.com/ddrisco11/loki-demo">Project page</a><br />
+      <sub>In development · Research repository private</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="190" align="center">
       <a href="https://github.com/ddrisco11/EurybiaPro"><img src="https://raw.githubusercontent.com/ddrisco11/EurybiaPro/main/assets/eurybiapro-app-card.png" alt="EurybiaPro app card with an illustrated shark" width="180" /></a>
     </td>
     <td>
